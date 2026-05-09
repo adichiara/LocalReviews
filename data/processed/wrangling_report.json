@@ -1,0 +1,16 @@
+{
+  "total_reviews": 10,
+  "missing": {
+    "review_date": 1,
+    "price_usd": 0,
+    "overall_score_numeric": 0,
+    "reviewer": 0,
+    "city": 0
+  },
+  "review_count_by_reviewer": {
+    "Joe": 7,
+    "Marie": 1,
+    "Jason": 1,
+    "Matt + Mike": 1
+  }
+}
